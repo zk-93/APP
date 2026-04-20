@@ -1,0 +1,25 @@
+
+.title[data-v-dd0334a9]{font-size:1.0625rem;font-weight:bold;margin-bottom:0.46875rem;}
+.info[data-v-dd0334a9]{font-size:0.8125rem;color:#666;margin:0.25rem 0;}
+.add-btn[data-v-dd0334a9]{margin:0.625rem 0;}
+.user-list[data-v-dd0334a9]{margin-top:0.625rem;}
+.user-item[data-v-dd0334a9]{
+  display:flex;justify-content:space-between;
+  padding:0.78125rem;background:#fff;border-radius:0.25rem;margin-bottom:0.3125rem;
+}
+.user-name[data-v-dd0334a9]{font-size:0.875rem;}
+.user-status[data-v-dd0334a9]{font-size:0.75rem;color:#1677ff;}
+.empty[data-v-dd0334a9]{text-align:center;padding:1.5625rem 0;color:#999;}
+
+/* 弹窗样式 */
+.dialog-mask[data-v-dd0334a9]{
+  position:fixed;top:0;left:0;right:0;bottom:0;
+  background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999;
+}
+.dialog-box[data-v-dd0334a9]{width:18.75rem;background:#fff;border-radius:0.5rem;padding:1.25rem;}
+.dialog-title[data-v-dd0334a9]{text-align:center;font-size:1rem;margin-bottom:0.9375rem;}
+.dialog-input[data-v-dd0334a9]{border:0.03125rem solid #eee;padding:0.625rem;border-radius:0.25rem;margin-bottom:0.9375rem;}
+.dialog-btns[data-v-dd0334a9]{display:flex;gap:0.625rem;}
+.dialog-btns uni-button[data-v-dd0334a9]{flex:1;}
+.cancel[data-v-dd0334a9]{background:#f5f5f5;}
+.confirm[data-v-dd0334a9]{background:#1677ff;color:#fff;}

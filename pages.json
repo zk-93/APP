@@ -1,0 +1,21 @@
+{
+	"pages": [
+		{"path": "pages/index/index","style": {"navigationBarTitleText": "四可调压装置现场APP"}},
+		{"path": "pages/area/create","style": {"navigationBarTitleText": "创建台区"}},
+		{"path": "pages/area/import","style": {"navigationBarTitleText": "导入台区用户资料"}},
+		{"path": "pages/area/detail","style": {"navigationBarTitleText": "台区详情"}},
+		{"path": "pages/user/detail","style": {"navigationBarTitleText": "用户详情"}},
+		{"path": "pages/photo/collect","style": {"navigationBarTitleText": "收资拍照"}},
+		{"path": "pages/photo/install","style": {"navigationBarTitleText": "安装拍照"}},
+		{"path": "pages/photo/model-recognition","style": {"navigationBarTitleText": "型号识别"}},
+		{"path": "pages/bluetooth/debug","style": {"navigationBarTitleText": "蓝牙调试"}},
+		{"path": "pages/check/archive","style": {"navigationBarTitleText": "验收归档"}}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarBackgroundColor": "#1677ff",
+		"backgroundColor": "#f5f5f5",
+		"navigationStyle": "default"
+	},
+	"uniIdRouter": {}
+}

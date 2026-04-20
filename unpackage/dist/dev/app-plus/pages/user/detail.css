@@ -1,0 +1,40 @@
+
+.card[data-v-51f45e2f] { padding: 0.9375rem;
+}
+.title[data-v-51f45e2f] { font-size: 1rem; font-weight: bold; margin-bottom: 0.625rem;
+}
+.info-item[data-v-51f45e2f] { font-size: 0.875rem; margin: 0.3125rem 0;
+}
+.status-text[data-v-51f45e2f] { color: #1677ff; font-weight: bold;
+}
+.btn-group[data-v-51f45e2f] { margin: 0.9375rem 0;
+}
+.btn-full[data-v-51f45e2f] { 
+  width: 100%; 
+  margin-bottom: 0.625rem; 
+  padding: 0.78125rem; 
+  font-size: 0.9375rem; 
+  border-radius: 0.25rem; 
+  border: none;
+}
+.btn-full[data-v-51f45e2f]:last-child { 
+  margin-bottom: 0;
+}
+.btn-primary[data-v-51f45e2f] { 
+  background: #1677ff; 
+  color: #fff;
+}
+.btn[data-v-51f45e2f] { 
+  background: #fff; 
+  color: #1677ff; 
+  border: 0.03125rem solid #1677ff;
+}
+.btn-warning[data-v-51f45e2f] {
+  background: #ff9800;
+  color: #fff;
+  border: 0.03125rem solid #ff9800;
+}
+.photo-group[data-v-51f45e2f] { margin-top: 0.9375rem;
+}
+.photo-title[data-v-51f45e2f] { font-size: 0.8125rem; color: #666; margin: 0.3125rem 0;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "four-adjust-pressure-app",
+  "version": "1.0.0",
+  "description": "台区数据管理APP",
+  "main": "main.js",
+  "scripts": {
+    "dev": "uni -p app",
+    "build": "uni build -p app"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1"
+  }
+}

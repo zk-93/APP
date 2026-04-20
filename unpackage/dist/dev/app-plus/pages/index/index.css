@@ -1,0 +1,185 @@
+
+/* 页面整体布局 */
+.container[data-v-1cf27b2a] {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f5f5;
+}
+
+/* 可滚动列表区域 */
+.area-scroll[data-v-1cf27b2a] {
+  flex: 1;
+  padding: 0.625rem;
+  overflow-y: auto;
+}
+
+/* 单个台区卡片样式 */
+.card[data-v-1cf27b2a] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.625rem;
+  background: #ffffff;
+  border-radius: 0.25rem;
+  margin-bottom: 0.46875rem;
+  box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.05);
+}
+
+/* 台区信息文字样式 */
+.area-item[data-v-1cf27b2a] {
+  flex: 1;
+}
+.text-lg[data-v-1cf27b2a] {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333333;
+}
+.text-gray[data-v-1cf27b2a] {
+  font-size: 0.75rem;
+  color: #666666;
+  margin-top: 0.25rem;
+}
+
+/* 操作按钮容器 */
+.operate-box[data-v-1cf27b2a] {
+  display: flex;
+  gap: 0.3125rem;
+}
+/* 小型按钮样式（导出/删除） */
+.mini-btn[data-v-1cf27b2a] {
+  font-size: 0.75rem;
+  padding: 0.3125rem 0.625rem;
+  border-radius: 0.1875rem;
+  border: none;
+}
+.export[data-v-1cf27b2a] {
+  background-color: #1677ff;
+  color: #ffffff;
+}
+.delete[data-v-1cf27b2a] {
+  background-color: #ff4d4f;
+  color: #ffffff;
+}
+
+/* 空列表提示 */
+.empty[data-v-1cf27b2a] {
+  text-align: center;
+  padding: 3.125rem 0;
+  color: #999999;
+  font-size: 0.875rem;
+}
+
+/* 删除弹窗遮罩 */
+.dialog-mask[data-v-1cf27b2a] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+/* 通用弹窗内容 */
+.dialog-box[data-v-1cf27b2a], .export-dialog-box[data-v-1cf27b2a] {
+  width: 18.75rem;
+  background: #ffffff;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+}
+.export-dialog-box[data-v-1cf27b2a] {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+.dialog-title[data-v-1cf27b2a] {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.625rem;
+  color: #333;
+}
+.dialog-content[data-v-1cf27b2a] {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 0.9375rem;
+}
+.dialog-btns[data-v-1cf27b2a] {
+  display: flex;
+  gap: 0.625rem;
+  margin-top: 0.625rem;
+}
+.dialog-btns uni-button[data-v-1cf27b2a] {
+  flex: 1;
+  border-radius: 0.25rem;
+  padding: 0.46875rem;
+  border: none;
+  font-size: 0.875rem;
+}
+.cancel[data-v-1cf27b2a] {
+  background: #f5f5f5;
+  color: #333;
+}
+.confirm[data-v-1cf27b2a] {
+  background: #1677ff;
+  color: #fff;
+}
+.confirm[data-v-1cf27b2a]:disabled {
+  background: #cccccc;
+  color: #999;
+}
+
+/* 批量导出弹窗样式 */
+.export-option[data-v-1cf27b2a] {
+  margin-bottom: 0.625rem;
+  padding-bottom: 0.625rem;
+  border-bottom: 1px solid #eee;
+}
+.radio-item[data-v-1cf27b2a] {
+  font-size: 0.875rem;
+  margin-bottom: 0.46875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3125rem;
+}
+.area-select-list[data-v-1cf27b2a] {
+  max-height: 40vh;
+  overflow-y: auto;
+  margin-bottom: 0.625rem;
+}
+.select-item[data-v-1cf27b2a] {
+  font-size: 0.875rem;
+  padding: 0.3125rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.3125rem;
+}
+
+/* 底部功能按钮栏（三按钮布局） */
+.bottom-bar[data-v-1cf27b2a] {
+  display: flex;
+  gap: 0.3125rem;
+  padding: 0.46875rem 0.625rem;
+  background: #ffffff;
+  border-top: 1px solid #eeeeee;
+}
+.operate-btn[data-v-1cf27b2a] {
+  flex: 1;
+  padding: 0.46875rem 0;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  border: none;
+  color: #ffffff;
+}
+.create-btn[data-v-1cf27b2a] {
+  background-color: #1677ff;
+}
+.export-all-btn[data-v-1cf27b2a] {
+  background-color: #faad14;
+}
+.import-btn[data-v-1cf27b2a] {
+  background-color: #52c41a;
+}
